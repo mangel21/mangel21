@@ -6,13 +6,13 @@ Previously worked on 16 nm FinFET sensor and control blocks for automotive VCSEL
 
 ## Selected repositories
 
-| Project | What it does | Stack |
+| Project | Description | Stack |
 |---|---|---|
-| [**navaja-app**](https://github.com/mangel21/navaja-app) | Local file converter and PDF toolkit for Windows (images, video, audio, PDF, documents, 3D), with remote phone access over Tailscale. Open source (AGPL-3.0). · [Website](https://mangel21.github.io/navaja-app/) | Python, pywebview, FFmpeg, PyMuPDF |
-| [**CircuiTikz-Editor**](https://github.com/mangel21/CircuiTikz-Editor) | Browser-based schematic editor that generates LaTeX CircuiTikZ code live as you draw. · [Live editor](https://mangel21.github.io/CircuiTikz-Editor/) | JavaScript, HTML Canvas |
-| [**flipdot-clac**](https://github.com/mangel21/flipdot-clac) | Hardware concept and reverse-pulse braking simulator for a silent 28 × 14 aluminium flip-dot display. · [Live demo](https://mangel21.github.io/flipdot-clac/) | JavaScript, HTML Canvas |
-| [**boceto-hablado**](https://github.com/mangel21/boceto-hablado) | Sketching canvas with local Whisper voice-to-stroke alignment for giving visual feedback to AI coding agents in T3 Code. | Python, Whisper, JavaScript (PWA) |
-| [**CV_Template**](https://github.com/mangel21/CV_Template) | Clean LaTeX CV template in classic and with-photo variants, ready for Overleaf or local `pdflatex`. | LaTeX |
+| [**`navaja-app`**](https://github.com/mangel21/navaja-app) | Local file converter and PDF toolkit for Windows, with phone access over Tailscale (AGPL-3.0). · [Website](https://mangel21.github.io/navaja-app/) | Python, pywebview, FFmpeg |
+| [**`CircuiTikz-Editor`**](https://github.com/mangel21/CircuiTikz-Editor) | Browser schematic editor that generates LaTeX CircuiTikZ code live. · [Live editor](https://mangel21.github.io/CircuiTikz-Editor/) | JavaScript, Canvas |
+| [**`flipdot-clac`**](https://github.com/mangel21/flipdot-clac) | Hardware concept and braking simulator for a silent 28 × 14 flip-dot display. · [Live demo](https://mangel21.github.io/flipdot-clac/) | JavaScript, Canvas |
+| [**`boceto-hablado`**](https://github.com/mangel21/boceto-hablado) | Sketching canvas with local Whisper voice-to-stroke sync for AI coding agents. | Python, Whisper, PWA |
+| [**`CV_Template`**](https://github.com/mangel21/CV_Template) | LaTeX CV template (classic and photo variants) for Overleaf or local `pdflatex`. | LaTeX |
 
 ## Tools & background
 
